@@ -1,0 +1,25 @@
+# Real-Time Trading Analytics Application
+# Python 3.10+ required
+
+# WebSocket and async
+websockets>=12.0
+# asyncio-compat>=0.1.2  # removed: no matching version found
+
+# Data processing
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Statistical analysis
+statsmodels>=0.14.0
+scipy>=1.10.0
+
+# Kalman filtering (optional, can use custom implementation)
+# pykalman>=0.9.5  # Uncomment if preferred over custom implementation
+
+# Frontend
+dash>=2.14.0
+plotly>=5.17.0
+
+# Utilities
+python-dateutil>=2.8.2
+
